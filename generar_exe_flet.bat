@@ -11,7 +11,7 @@ if not exist "requirements.txt" (
     exit /b 1
 )
 
-for %%F in (cs16_asset_tracker_flet.py cs16_core.py cs16_data.py cs16_texts.py) do (
+for %%F in (cs16_asset_tracker_flet.py cs16_core.py cs16_data.py cs16_texts.py cs16_tracker.ico) do (
     if not exist "%%F" (
         echo [ERROR] No se encontro %%F en "%SCRIPT_DIR%".
         pause
@@ -42,7 +42,7 @@ if %errorlevel% neq 0 (
 )
 
 echo [2/2] Generando el ejecutable con flet pack...
-flet pack cs16_asset_tracker_flet.py --name cs16_asset_tracker --product-name "CS16 Asset Tracker" --file-version 1.0.0.0 --product-version 1.0.0.0 --file-description "CS 1.6 Asset & Server Tracker - por Joel Vasquez (pity alvarez / joelvasquezweb)" --company-name "Joel Vasquez" --copyright "(c) 2026 Joel Vasquez - GameBanana: gamebanana.com/members/1778923 - GitHub: github.com/joelvasquezweb" --yes
+flet pack cs16_asset_tracker_flet.py --name cs16_asset_tracker --icon cs16_tracker.ico --product-name "CS16 Asset Tracker" --file-version 1.0.0.0 --product-version 1.0.0.0 --yes
 if %errorlevel% neq 0 (
     echo [ERROR] Fallo la generacion del ejecutable con flet pack.
     pause
