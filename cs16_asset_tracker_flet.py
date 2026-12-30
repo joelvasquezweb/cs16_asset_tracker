@@ -1,4 +1,4 @@
-"""Interfaz de CS 1.6 Asset & Server Tracker (Flet)."""
+"""Interfaz de CS 1.6 Asset Tracker (Flet)."""
 
 import asyncio
 import contextlib
@@ -280,7 +280,7 @@ class App:
     # Configura la ventana y dibuja la primera pantalla.
     def start_ui(self) -> None:
         page = self.page
-        page.title = f"CS 1.6 Asset & Server Tracker v{core.VERSION}"
+        page.title = f"CS 1.6 Asset Tracker v{core.VERSION}"
         page.theme_mode = ft.ThemeMode.DARK
         page.padding = 0
         page.bgcolor = BASE

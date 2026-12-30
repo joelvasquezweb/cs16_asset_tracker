@@ -1,4 +1,4 @@
-# CS 1.6 Asset & Server Tracker 1.0
+# CS 1.6 Asset Tracker 1.0
 
 Registra lo que un servidor de Counter-Strike 1.6 te hace descargar, lo respalda por servidor y mapa (ZIP o carpeta) y limpia el juego con opción de deshacer. Funciona con Steam y No Steam.
 
