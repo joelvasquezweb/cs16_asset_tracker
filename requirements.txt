@@ -1,0 +1,4 @@
+flet==1.2.2
+flet-cli==1.2.2
+flet-desktop==1.2.2
+pyinstaller
