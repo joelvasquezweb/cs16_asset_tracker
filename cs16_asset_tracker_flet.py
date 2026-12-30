@@ -177,7 +177,7 @@ class App:
 
     @property
     def lang(self) -> str:
-        return "en" if self.settings.get("language") == "en" else "es"
+        return "es" if self.settings.get("language") == "es" else "en"
 
     @property
     def auto_server(self) -> bool:
