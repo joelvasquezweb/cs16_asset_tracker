@@ -1,0 +1,9 @@
+ES: CS 1.6 Asset Tracker es gratuito y su código fuente está disponible. 
+Podés usar, copiar, modificar y compartir el programa y su código, incluso en otros sitios, siempre que me des crédito como autor, incluyas un enlace a esta página y conserves esta licencia. 
+Si lo modificás, aclaralo. No está permitido vender el programa ni su código, ni tampoco sus versiones modificadas. 
+Se ofrece tal cual, sin garantías; usalo bajo tu propia responsabilidad.
+
+EN: CS 1.6 Asset Tracker is free and its source code is available. 
+You may use, copy, modify and share the program and its code, including on other sites, as long as you credit me as the author, include a link to this page and keep this license. 
+If you modify it, say so. Selling the program, its code or modified versions of them is not allowed. 
+Provided as is, without warranty; use at your own risk.
